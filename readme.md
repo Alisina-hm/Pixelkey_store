@@ -1,16 +1,17 @@
+
 # 🎮 PixelKey
 
-### فروشگاه کیبورد
+### Keyboard Store
 
-فروشگاهی مفهومی و نمونه کاری برای طراحی سایت.
+A concept e-commerce website and portfolio project focused on modern web design.
 
 ---
 
-## ✨ درباره پروژه
+## ✨ About the Project
 
-طراحی مدرن و پویا
+A modern and dynamic website design.
 
-## 🚀 تکنولوژی‌های استفاده‌شده
+## 🚀 Technologies Used
 
 - HTML5
 - CSS3
@@ -18,18 +19,18 @@
 - Tailwind CSS
 - Git & GitHub
 
-## 📌 امکانات پروژه
+## 📌 Project Features
 
-- [ ] طراحی رابط کاربری صفحه اصلی
-- [ ] نمایش محصولات
-- [ ] دسته‌بندی محصولات
-- [ ] جستجو و فیلتر
-- [ ] صفحه جزئیات محصول
-- [ ] سبد خرید
-- [ ] حساب کاربری
-- [ ] طراحی واکنش‌گرا (Responsive)
+- [ ] Homepage UI Design
+- [ ] Product Display
+- [ ] Product Categories
+- [ ] Search & Filtering
+- [ ] Product Details Page
+- [ ] Shopping Cart
+- [ ] User Account
+- [ ] Responsive Design
 
-## 👨‍💻 توسعه‌دهنده
+## 👨‍💻 Developer
 
 **Alisina**
 
