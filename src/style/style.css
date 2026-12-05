@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+.nav-btn {
+  padding: 8px;
+  border-radius: 12px;
+  transition: background-color 0.3s;
+}
+
+.nav-btn.active {
+  background-color: #3e3b36;
+  color: #fafafa;
+}

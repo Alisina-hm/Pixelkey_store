@@ -4,6 +4,6 @@
     "tailwindcss": "^4.3.5"
   },
   "scripts": {
-    "dev": "npx @tailwindcss/cli -i ./src/css/input.css -o ./src/css/output.css --watch"
+    "dev": "npx @tailwindcss/cli -i ./src/style/style.css -o ./src/style/output.css --watch"
   }
 }
